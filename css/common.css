@@ -74,3 +74,9 @@ address {
   clip: rect(0 0 0 0); /* Обрізає видиму область елемента */
   clip-path: inset(50%); /* Альтернатива clip для сучасних браузерів */
 }
+button,
+input,
+textarea {
+  outline: none;
+  font-family: inherit;
+}
