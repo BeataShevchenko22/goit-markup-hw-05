@@ -70,23 +70,25 @@
   min-height: 40px;
   font-family: 'Roboto', sans-serif;
   color: #434455;
+  transition: border-color 250ms ease-in-out;
 }
 .modal-input:focus {
-  border: 1px solid #4d5ae5;
+  border-color: 1px solid #4d5ae5;
 }
 .modal-input:focus + .modal-input-icon {
   color: #4d5ae5;
 }
 .modal-comment {
-  border: 1px solid rgba(46, 47, 66, 0.4);
+  border-color: 1px solid rgba(46, 47, 66, 0.4);
   border-radius: 4px;
   padding: 8px 16px;
   width: 360px;
   height: 120px;
   resize: none;
+  transition: border-color 250ms ease-in-out;
 }
 .modal-comment:focus {
-  border: 1px solid #4d5ae5;
+  border-color: 1px solid #4d5ae5;
 }
 .modal-label-comment {
   margin-bottom: 16px;
@@ -117,6 +119,7 @@
 .checkbox-adreement-icon {
   color: #f4f4fd;
   opacity: 0;
+  transition: opacity 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 .orig-checkbox:checked + .agreement > .checkbox-agreement {
   border-color: transparent;
@@ -134,12 +137,16 @@
   width: 169px;
   height: 56px;
   box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
-  background: #4d5ae5;
+  background-color: #4d5ae5;
   display: block;
   margin: 0 auto;
   border: 0px solid transparent;
   transition: background-color 250ms ease-in-out;
   color: #fff;
+}
+.modal-button:hover,
+.modal-button:focus {
+  background-color: #404bbf;
 }
 .agreement-container {
   margin-bottom: 24px;

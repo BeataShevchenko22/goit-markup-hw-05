@@ -65,6 +65,7 @@
   height: 40px;
   background-color: rgba(0, 0, 0, 0);
   color: #fff;
+  transition: border-color 250ms ease-in-out;
 }
 .footer-email::placeholder {
   font-family: 'Roboto', sans-serif;
@@ -76,7 +77,7 @@
 }
 .footer-email:focus,
 .footer-email:hover {
-  border: 1px solid #31d0aa;
+  border-color: 1px solid #31d0aa;
 }
 .footer-subscribe {
   margin-left: auto;
@@ -98,6 +99,10 @@
   align-items: center;
   color: #fff;
   transition: background-color 250ms ease-in-out;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
 }
 .footer-button:hover,
 .footer-button:focus {
