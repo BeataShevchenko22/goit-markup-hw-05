@@ -66,6 +66,10 @@
   background-color: rgba(0, 0, 0, 0);
   color: #fff;
   transition: border-color 250ms ease-in-out;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.17;
+  letter-spacing: 0.04em;
 }
 .footer-email::placeholder {
   font-family: 'Roboto', sans-serif;
@@ -77,7 +81,7 @@
 }
 .footer-email:focus,
 .footer-email:hover {
-  border-color: 1px solid #31d0aa;
+  border-color: #31d0aa;
 }
 .footer-subscribe {
   margin-left: auto;
